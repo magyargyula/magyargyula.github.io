@@ -1,2 +1,2 @@
-# magyargyula.github.io
+# mgyula.github.io
 Gyu portfolio
