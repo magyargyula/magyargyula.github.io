@@ -1,2 +1,2 @@
 # magyargyula.github.io
-Gyu portfolio
+My personal portfolio
